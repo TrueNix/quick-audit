@@ -5,7 +5,6 @@
 [![Python 3.7+](https://img.shields.io/badge/Python-3.7%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![No Dependencies](https://img.shields.io/badge/Dependencies-0-lightgrey.svg)](#)
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/TrueNix?label=Sponsor&logo=github-sponsors&style=flat)](https://github.com/sponsors/TrueNix)
 
 ## Features
 
@@ -87,37 +86,6 @@ python quick_audit.py https://target.com
 ## ⚠️ Disclaimer
 
 **For authorized testing only.** Always obtain proper permission before scanning any system you do not own or have explicit authorization to test. The authors are not responsible for misuse of this tool.
-
----
-
-## 💖 Support This Project
-
-If you find `quick-audit` useful, consider supporting its development:
-
-### GitHub Sponsors
-
-[![GitHub Sponsors](https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F-Sponsor%20me%20on%20GitHub-2ea44f?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/TrueNix)
-
-### Buy Me a Coffee
-
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/truenix)
-
-### Cryptocurrency Donations
-
-| Currency | Address |
-|---|---|
-| 🟠 **Bitcoin (BTC)** | `bc1qxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx` |
-| 🔵 **Ethereum (ETH)** | `0xYourEthereumAddressHereXXXXXXXXXXXXX` |
-| 🟢 **USDT (TRC-20)** | `TYourTronAddressHereXXXXXXXXXXXXXXXXXX` |
-| 🟡 **Dogecoin (DOGE)** | `DYourDogeAddressHereXXXXXXXXXXXXXXXXXX` |
-
-```
-BTC:  bc1qxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-ETH:  0xYourEthereumAddressHereXXXXXXXXXXXXX
-DOGE: DYourDogeAddressHereXXXXXXXXXXXXXXXXXX
-```
-
-*Every donation helps keep this project free and open-source! 🙏*
 
 ---
 
